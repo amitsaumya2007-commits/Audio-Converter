@@ -14,7 +14,7 @@ Quick setup
 4. When prompted, enter the audio file path (e.g., ./audio/sample.mp3). Output is saved to transcript.json and printed.
 
 Notes
-- Requires Python 3.9+. The project includes a virtualenv folder (stt_venv) — activate if desired.
+- Requires Python 3.9+.
 - Main libraries: deepgram-sdk, httpx, pydantic.
 - The script is minimal; for production, store API keys in environment variables and add error handling.
 
